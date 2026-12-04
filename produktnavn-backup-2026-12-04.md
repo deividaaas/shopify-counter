@@ -32,3 +32,7 @@
 | 8463098478850 | BI-LED: NHK M1 | Bi-LED projektor – NHK M1 |
 | 8235271848194 | Mitsubishi Electric W3T216 xenon tenningsadapter | Xenon-tenningsadapter – Mitsubishi Electric W3T216 |
 | 8072258191618 | A2129005424 LED Modul for Mercedes-Benz E-Klasse W212 C207 A2C73610906 | LED-modul – Mercedes-Benz E-Klasse W212/C207, A2129005424 / A2C73610906 |
+| 7870622728450 | D4s LEDkit 35W / Xenon til LED konverteringskit 2.0 | D4S LED-konverteringskit 2.0 – xenon til LED, 35W |
+| 7902003790082 | D5s LEDkit 35W / Xenon til LED konverteringskit 2.0 | D5S LED-konverteringskit 2.0 – xenon til LED, 35W |
+| 9371661435138 | Osram LEDriving HL EASY Xen D1S LED Konvertering – 6000K – Plug & Play | D1S LED-konvertering – Osram LEDriving HL Easy Xen, 6000K, plug & play |
+| 9598524915970 | OSRAM LEDriving HL EASY XEN D5S LED-kit 6500K | D5S LED-konvertering – Osram LEDriving HL Easy Xen, 6500K |
