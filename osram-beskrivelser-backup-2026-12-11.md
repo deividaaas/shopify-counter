@@ -56,3 +56,28 @@ Tekst: høyytende retrofit for eldre frontlykter; klassiske kjøretøy og unge k
 <p><strong>Spesifikasjoner</strong></p><ul><li>Merke: Osram</li><li>Modell: LEDriving HL EASY Xen</li><li>Sokkel: D3S</li><li>Teknologi: LED</li><li>Fargetemperatur: 6000K</li><li>Spenning: 12V</li><li>Bruksområde: Nær- og fjernlys</li></ul>
 <p><strong>Hva følger med</strong></p><ul><li>2 stk LED konverteringspærer (D3S)</li></ul>
 ```
+
+# Runde 1b (titler + Amarok, Easy Xen D1S/D5S, Cool Blue Intense D1S/D2S/D3S)
+
+Gamle titler:
+- 9246045634818: HB3 LED – Osram Night Breaker LED Smart, opptil 330 % mer lys
+- 9371661664514: D3S LED-konvertering – Osram LEDriving HL Easy Xen, 6000K, plug & play
+- 9371661435138: D1S LED-konvertering – Osram LEDriving HL Easy Xen, 6000K, plug & play
+- 5954272526486: Frontlykter VW Amarok – Osram LEDriving Xenarc, erstatter halogen
+- 7069753442454: D2s OSRAM XENARC Cool Blue Intense CBI Next Gen Xenonpærer
+- 8072824684802: D3s OSRAM XENARC Cool Blue Intense CBI Next Gen Xenonpærer
+
+## 5954272526486 Amarok (gammel tekst, sammendrag)
+Komplett LED-frontlys: LED-parklys, nærlys, fjernlys, kjørelys og dynamisk LED-blinklys. Opptil 200 % mer lys vs originale halogenlykter, opptil 100 % hvitere, lysområde opptil 200 m. Moderne lysstyring, diffusor, homogen lysfordeling, pikselfri optikk. ECE R6/R7/R48/R87/R112, lovlig, ingen registrering. Plug & play, kabler endres ikke. Ingen justering av lysområde, ingen lyktespyler. Testet i Osram miljølab, IP69K. Lenke: OSRAM 2 års garanti (guarantee-process-for-headlights). Passer: VW Amarok med originale halogenlykter 2010 og utover; ikke for xenon. «I noe tilfeller trenges det koding med VCDS» med lenke https://cdn.shopify.com/s/files/1/1101/3014/files/336890-Kodningsmanual-VCDS-en.pdf?v=1606854689 . YouTube-iframe https://www.youtube.com/embed/dyyN2GozY_g?si=L2SfADelx_FmPXhg
+
+## 9371661435138 Easy Xen D1S
+Identisk med gammel D3S Easy Xen-tekst over, men D1S.
+
+## 9598524915970 Easy Xen D5S
+Tekst med +180 % (ECE R98), 5000 lm, 6500K, aktiv kjøling, 12V, PK32d-7, 66540DWESY-2HB, 50W, 5000 t, 2 stk, «kontroller pæretype og plass», «OSRAM anbefaler fagperson», «ikke ECE-godkjent». (Var allerede korrekt.)
+
+## Cool Blue Intense D1S/D2S/D3S (felles gammel tekst)
+Intro «Det ekstra hvit lyset med opptil 6200K … 150% mer lys sammenlignet med originale xenonpærer … spesielt fyllesystem i stedet for belegg … oppmerksomhetseffekt». GENUINE-avsnitt (80 %). Garanti-lenke «2 års garanti». «Finn min størrelse»-lenke til Philips.
+- D1S: 2x D1S CBI Next gen; OSRAM 66144/66142/66140/66146/66145/66147; PHILIPS 85402/85407/85410/85415; AUDI N10445701; BMW 63217162862/63217160807; MERCEDES 91013900000 / N 000000 004248; PK32D-2; 2500 t; «35W og 55W»; 6200K; 3400 lm est.
+- D2S: 2x Osram 66240 D2S CBN; OSRAM 66040/66240; PHILIPS 85122/85122+/85122C1/85122WX; BMW 63 21 7 160 806; AUDI N 104 457 01; LEXUS 909812002; MB 910139-000001; PK32D; 2000 t; «35W og 55W»; 6000K; 3400 lm est.
+- D3S: 2x D3S CBI Next gen; OSRAM 66340/66340HBI; PHILIPS 42302, 42302XV, 9285335244; AUDI 0903110500; FORD 7L7Z13N021A; PK32D-5; 2500 t; «35W og 55W»; 6200K; 3400 lm est.
