@@ -90,3 +90,9 @@ Intro «Det ekstra hvit lyset med opptil 6200K … 150% mer lys sammenlignet med
 - 8866048540930 HL EASY H3 GEN 2: plug & play, 6500K, vifte, kompakt; 9 W, 12 V, PK22s; offroad; «ikke ECE-godkjent … tap av forsikring og driftslisens»; 2x.
 - 9314408071426 HL EASY GEN 2 H8/H9/H11/H16: lang tekst, 1:1 socket, plug & play, 6500K, vifte, 12V, frontlys/tåkelys, 26W, 2000 lm, 65 mm, 14,8 mm, 32 g, 2 stk, montering/plass-avsnitt, lenke Produktbladet (pdf.do?cid=GPS01_37861416…ZMP_4069894). MANGLET ikke-ECE-advarsel.
 - 9314404696322 HL EASY GEN 2 HB3/HB4/H10/HIR2: tilsvarende, HB3/HIR1/H10/HB4/HIR2, nær/fjern/kjørelys/posisjon, 26W, 2000 lm, 70 mm, 39 g, lenke Produktbladet (GPS01_37861419…ZMP_4073762). MANGLET ikke-ECE-advarsel.
+
+# Runde 2b (sammendrag)
+- Gamle titler: 6974974230678 «D4S 35W OSRAM XENARC 66440 CLASSIC»; 9246045602050 «H9 OSRAM NIGHT BREAKER LED SMART +330%».
+- 8839291797762 H7 LED SMART / 8839292715266 H4/H19 LED SMART: lang ChatGPT-tekst «Oppdag neste generasjon…», 330 %, 6000K, 50 % mindre blending, 60 % lavere energi, 6x levetid, kompatibilitetsliste, spes (H7: 16 W, 1550 lm, 52 g, 71 mm, Tc 3000/B3 1500; H4: 21/20 W, 1650/1000 lm, 73 g, 84 mm), «Perfekt som oppgradering…», 5 års garanti, ABG.
+- 9246045602050 H9 LED SMART: «ECE-godkjent … ECE R37 … lovlig der H9 er originalt spesifisert» (FEIL), integrert elektronikk, spesliste (12V, Hvit, ECE R37, Personbil, 2 stk).
+- 8857342443778 HB4 / 8857343197442 H8 / 8857343099138 H10 / 8857342804226 H16 LED SMART (tåke): felles tekst om tåkelys, 6000K, 80 % mindre energi, 6x levetid, 3000 t, godkjent for vei (land/kjøretøy), IP54, miljølab, spes (HB4 10 W/1095 lm/72 mm/63 g; H8 7 W/800 lm/72/63; H10 7 W/850 lm/72/62; H16 4 W/500 lm/72/63), 5 års garanti.
