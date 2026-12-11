@@ -96,3 +96,39 @@ Intro «Det ekstra hvit lyset med opptil 6200K … 150% mer lys sammenlignet med
 - 8839291797762 H7 LED SMART / 8839292715266 H4/H19 LED SMART: lang ChatGPT-tekst «Oppdag neste generasjon…», 330 %, 6000K, 50 % mindre blending, 60 % lavere energi, 6x levetid, kompatibilitetsliste, spes (H7: 16 W, 1550 lm, 52 g, 71 mm, Tc 3000/B3 1500; H4: 21/20 W, 1650/1000 lm, 73 g, 84 mm), «Perfekt som oppgradering…», 5 års garanti, ABG.
 - 9246045602050 H9 LED SMART: «ECE-godkjent … ECE R37 … lovlig der H9 er originalt spesifisert» (FEIL), integrert elektronikk, spesliste (12V, Hvit, ECE R37, Personbil, 2 stk).
 - 8857342443778 HB4 / 8857343197442 H8 / 8857343099138 H10 / 8857342804226 H16 LED SMART (tåke): felles tekst om tåkelys, 6000K, 80 % mindre energi, 6x levetid, 3000 t, godkjent for vei (land/kjøretøy), IP54, miljølab, spes (HB4 10 W/1095 lm/72 mm/63 g; H8 7 W/800 lm/72/63; H10 7 W/850 lm/72/62; H16 4 W/500 lm/72/63), 5 års garanti.
+
+## Runde 3 – titler (gamle titler, 11. des.)
+| Product-id | Gammel tittel |
+|---|---|
+| 8699933425922 | H7: Osram Night breaker 220 |
+| 8699931492610 | H4: Osram Night breaker 220 |
+| 8699934015746 | H11: Osram Night breaker 220 |
+| 8981563801858 | H7 Osram Night Breaker LED START |
+| 8981568225538 | H4: Osram Night Breaker LED START +230% |
+| 8839291797762 | H7 OSRAM NIGHT BREAKER LED SMART |
+| 8839292715266 | H4/H19 OSRAM NIGHT BREAKER LED SMART 330% |
+| 8857343197442 | H8: OSRAM NIGHT BREAKER LED SMART |
+| 8857343099138 | H10: OSRAM NIGHT BREAKER LED SMART |
+| 8857342804226 | H16: OSRAM NIGHT BREAKER LED SMART |
+| 8857342443778 | HB4: OSRAM NIGHT BREAKER LED SMART |
+| 8822310699266 | H1: Osram Night Breaker LED +230% GEN. 2 |
+| 9196699517186 | H7 OSRAM TRUCKSTAR LED 230% |
+| 8691219857666 | H1: LEDriving® HL VINTAGE 2700K |
+| 8691221725442 | H7 / H18 : Osram LEDriving® HL VINTAGE 2700K |
+| 8866048540930 | OSRAM LEDriving HL EASY H3 GEN 2 – Kompakt og kraftig LED-oppgradering for høy- og nærlys |
+| 9314408071426 | OSRAM LEDriving HL EASY GEN 2 H8/H9/H11/H16 LED pærer 6500K |
+| 9314404696322 | OSRAM LEDriving HL EASY GEN 2 HB3/HB4/H10/HIR2 LED pærer 6500K |
+| 8691229229314 | D4s Osram Night Breaker Xenarc XNB 220 Xenonpærer |
+| 9204328071426 | D3s OSRAM XENARC Cool Blue Boost CBB Xenonpærer |
+| 1803230871601 | D4s OSRAM XENARC Cool Blue Boost CBB Xenonpærer |
+| 8768099942658 | Osram Cool Blue Intense Xenarc D8S |
+| 4405576007815 | Osram XENARC ORIGINAL D8S 25w |
+| 9598510792962 | OSRAM XENARC ORIGINAL D5S Xenonpære 25W 4500K |
+| 6974958141590 | D1S 35W PK32D-2 XENARC CLASSIC |
+| 6974960042134 | D2S 35W PK32D-2 XENARC CLASSIC |
+| 6974968594582 | D3S 35W PK32D-5 XENARC CLASSIC |
+| 8865826341122 | Osram NIGHT BREAKER LED W5W |
+| 7526246187266 | Osram W5W Cool Blue INTENSE NextGen |
+| 8814510768386 | Osram LEDriving SL W5W YELLOW LED pærer |
+| 9246991515906 | C5W OSRAM NIGHT BREAKER LED ECE |
+| 9444577542402 | P21W / BA15s Osram LEDriving SL LED 6000K |
